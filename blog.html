@@ -1,0 +1,651 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f2b25">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coat Room">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+<title>Blog | Winter Coat Tips & Landa Shopping Guide | Coat Room</title>
+
+<meta name="description" content="Tips for choosing and styling winter coats, and a guide to buying imported leftover (landa) coats in Pakistan, from the Coat Room blog.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blog | Winter Coat Tips & Landa Shopping Guide | Coat Room">
+<meta property="og:description" content="Tips for choosing and styling winter coats, and a guide to buying imported leftover (landa) coats in Pakistan, from the Coat Room blog.">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Blog | Winter Coat Tips & Landa Shopping Guide | Coat Room">
+<meta name="twitter:description" content="Tips for choosing and styling winter coats and buying imported leftover (landa) coats in Pakistan.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header entrance */
+.site-header {
+  animation: blogHeaderIn 0.8s ease both;
+}
+
+@keyframes blogHeaderIn {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo animation */
+.logo {
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logo-mark {
+  animation: blogLogoFloat 3s ease-in-out infinite;
+}
+
+@keyframes blogLogoFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* Navigation underline */
+.nav a:not(.btn) {
+  position: relative;
+}
+
+.nav a:not(.btn)::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.nav a:not(.btn):hover::after {
+  width: 100%;
+}
+
+/* Blog heading entrance */
+.page-head h1 {
+  animation: blogTitleIn 0.9s ease both;
+}
+
+.page-head p {
+  animation: blogDescriptionIn 1s ease both;
+  animation-delay: 0.2s;
+}
+
+@keyframes blogTitleIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes blogDescriptionIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Blog card entrance */
+.post {
+  opacity: 0;
+  animation: blogPostIn 0.9s ease forwards;
+}
+
+.post-big {
+  animation-delay: 0.15s;
+}
+
+.grid-2 .post:nth-child(1) {
+  animation-delay: 0.3s;
+}
+
+.grid-2 .post:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+@keyframes blogPostIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Blog images: preserve original dimensions */
+.post img {
+  display: block;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.post-big > img {
+  display: block;
+  width: 450px;
+  max-width: 100%;
+  height: 315px;
+  margin: 0 auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Image hover zoom */
+.post:hover img {
+  filter: brightness(1.04);
+}
+
+.post:not(.post-big):hover img {
+  transform: scale(1.025);
+}
+
+.post-big:hover > img {
+  transform: scale(1.025);
+}
+
+/* Blog card hover */
+.post {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.post:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.09);
+}
+
+/* Blog titles */
+.post h2,
+.post h3 {
+  transition: color 0.3s ease;
+}
+
+.post:hover h2,
+.post:hover h3 {
+  color: #a07850;
+}
+
+/* Read More button */
+.link-btn {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.link-btn:hover {
+  transform: translateX(5px);
+  color: #a07850;
+}
+
+/* Read More content animation */
+.post-more:not([hidden]) {
+  animation: blogMoreIn 0.5s ease both;
+}
+
+@keyframes blogMoreIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Footer links */
+.site-footer a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.site-footer a:hover {
+  transform: translateX(4px);
+}
+
+/* Footer reveal */
+.blog-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.blog-reveal.blog-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive images */
+@media (max-width: 600px) {
+  .post img {
+    width: 100%;
+    max-width: 100%;
+    height: 420px;
+  }
+
+  .post-big > img {
+    width: 100%;
+    max-width: 100%;
+    height: 315px;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .post:hover {
+    transform: translateY(-3px);
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .post,
+  .blog-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="logo" href="index.html" aria-label="Coat Room home">
+      <svg class="logo-mark" viewBox="0 0 48 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 10a4 4 0 1 0-4-4"/>
+        <path d="M24 10v4L3 26a2 2 0 0 0 1 3.5h40a2 2 0 0 0 1-3.5L24 14"/>
+      </svg>
+      <span>Coat Room</span>
+    </a>
+
+    <nav id="nav" class="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="blog.html" aria-current="page">Blog</a>
+      <a class="btn btn-dark nav-cta" href="shop.html">Shop Now</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+
+<main>
+
+<section class="page-head">
+  <div class="container">
+
+    <h1>Our Blog</h1>
+
+    <p>
+      Tips and ideas for your winter wardrobe, and how to shop
+      imported leftover coats smartly.
+    </p>
+
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container">
+
+    <!-- Blog Post 1 -->
+    <article class="post post-big">
+
+      <img
+        src="assets/coats/Coat-Display2.webp"
+        alt="Coat Room winter coat collection and winter fashion tips"
+        width="600"
+        height="420"
+        loading="lazy"
+      >
+
+      <div class="post-body">
+
+        <h2>5 Tips for Choosing the Perfect Winter Coat</h2>
+
+        <p>
+          Simple checks to find a coat that fits your style and your budget.
+        </p>
+
+        <div class="post-more" id="more-p1" hidden>
+
+          <p>
+            Check the fit first. You should be able to wear a sweater
+            underneath and still lift your arms comfortably.
+          </p>
+
+          <p>
+            Look at the fabric and lining. Heavier, tightly woven fabric
+            usually keeps you warmer. Check that the lining has no tears.
+          </p>
+
+          <p>
+            Inspect buttons, zips and seams. These are the parts that
+            wear out first, and they are easy to check in a minute.
+          </p>
+
+          <p>
+            Choose a colour you will wear often. Black, beige, brown
+            and grey go with most outfits.
+          </p>
+
+          <p>
+            Set a budget and compare. Imported leftover coats often
+            cost far less than new ones, so you can get more coat
+            for your money.
+          </p>
+
+        </div>
+
+        <button
+          class="link-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="more-p1"
+        >
+          Read More
+        </button>
+
+      </div>
+    </article>
+
+    <!-- Blog Posts 2 and 3 -->
+    <div class="grid grid-2">
+
+      <!-- Blog Post 2 -->
+      <article class="post">
+
+        <img
+          src="assets/coats/Coat-Display3.webp"
+          alt="Imported leftover winter coats and landa shopping guide"
+          width="600"
+          height="420"
+          loading="lazy"
+        >
+
+        <div class="post-body">
+
+          <h3>Landa Coats Explained: How to Shop Smart</h3>
+
+          <p>
+            What landa means and what to look for when buying
+            imported leftover coats.
+          </p>
+
+          <div class="post-more" id="more-p2" hidden>
+
+            <p>
+              Landa is the local name for leftover clothing that
+              is imported from other countries and sold at low prices.
+            </p>
+
+            <p>
+              Quality varies from piece to piece, which is why
+              checking each coat matters. Look for even colour,
+              intact seams and a clean lining.
+            </p>
+
+            <p>
+              At Coat Room every coat is checked and labelled
+              New, Like New or Pre-loved, so the condition is
+              clear before you enquire.
+            </p>
+
+            <p>
+              Ask for more photos or details on WhatsApp if you
+              want to know more about a coat.
+            </p>
+
+          </div>
+
+          <button
+            class="link-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="more-p2"
+          >
+            Read More
+          </button>
+
+        </div>
+      </article>
+
+      <!-- Blog Post 3 -->
+      <article class="post">
+
+        <img
+          src="assets/coats/Coat-Display4.webp"
+          alt="Winter coat styling inspiration for women and girls"
+          width="600"
+          height="420"
+          loading="lazy"
+        >
+
+        <div class="post-body">
+
+          <h3>How to Style Your Winter Coat</h3>
+
+          <p>
+            Easy ways to wear one coat with many outfits.
+          </p>
+
+          <div class="post-more" id="more-p3" hidden>
+
+            <p>
+              Pair a beige or cream coat with dark trousers
+              for a clean, balanced look.
+            </p>
+
+            <p>
+              Wear a black or grey coat over a knit and jeans
+              for everyday outfits that still look sharp.
+            </p>
+
+            <p>
+              A brown coat works well with cream, denim
+              and darker knitwear.
+            </p>
+
+            <p>
+              Keep accessories simple. A scarf in a matching
+              tone ties the outfit together.
+            </p>
+
+          </div>
+
+          <button
+            class="link-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="more-p3"
+          >
+            Read More
+          </button>
+
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+
+  <div class="container footer-grid">
+
+    <div>
+      <p class="footer-brand">Coat Room</p>
+
+      <p class="footer-text">
+        Imported leftover winter coats (landa) from abroad,
+        sorted, quality checked and sold at affordable prices in Pakistan.
+      </p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+
+      <h2 class="footer-h">Explore</h2>
+
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="blog.html">Blog</a>
+
+    </nav>
+
+    <div>
+
+      <h2 class="footer-h">Contact</h2>
+
+      <p class="footer-text">
+        <a href="mailto:IDuk1525253@gmail.com">IDuk1525253@gmail.com</a><br>
+        <a href="tel:03495892232">03495892232</a><br>
+        UMER HOUSE PIPELINE BANK COLONY (NEAR QUBA MASJID) DHAMYAL ROAD RAWALPINDI
+      </p>
+
+      <div class="socials">
+
+        <a href="https://www.instagram.com/uk1525253?utm_source=qr&amp;evlk=MXI0M2dqaTlwM2F5" target="_blank" rel="noopener noreferrer" aria-label="Instagram @uk1525253">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.3" cy="6.7" r="1" fill="currentColor"/>
+          </svg>
+        </a>
+
+        <a href="https://www.tiktok.com/@coatroom8" target="_blank" rel="noopener noreferrer" aria-label="TikTok @coatroom8">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16.5 3c.3 2.2 1.6 3.7 3.8 3.9v3a7 7 0 0 1-3.7-1.2v6.2a5.9 5.9 0 1 1-5.9-5.9c.3 0 .6 0 .9.1v3.1a2.9 2.9 0 1 0 2 2.7V3z"/>
+          </svg>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <p class="copyright">
+    &copy; 2026 Coat Room. All rights reserved.
+  </p>
+
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+
+<script>
+/* Blog page scroll reveal */
+document.addEventListener("DOMContentLoaded", function () {
+
+  const revealItems = document.querySelectorAll(
+    ".site-footer .footer-grid > div, " +
+    ".site-footer .footer-grid > nav, " +
+    ".copyright"
+  );
+
+  revealItems.forEach(function (item, index) {
+    item.classList.add("blog-reveal");
+    item.style.transitionDelay = (index % 3) * 0.12 + "s";
+  });
+
+  if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver(function (entries) {
+
+      entries.forEach(function (entry) {
+
+        if (entry.isIntersecting) {
+          entry.target.classList.add("blog-visible");
+          observer.unobserve(entry.target);
+        }
+
+      });
+
+    }, {
+      threshold: 0.12,
+      rootMargin: "0px 0px -40px 0px"
+    });
+
+    revealItems.forEach(function (item) {
+      observer.observe(item);
+    });
+
+  } else {
+
+    revealItems.forEach(function (item) {
+      item.classList.add("blog-visible");
+    });
+
+  }
+
+});
+</script>
+
+</body>
+</html>

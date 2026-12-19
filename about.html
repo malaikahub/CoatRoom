@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f2b25">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coat Room">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+<title>About Coat Room | Affordable Imported Winter Coats in Pakistan</title>
+
+<meta name="description" content="Discover Coat Room's mission to make stylish winter fashion affordable in Pakistan through quality-checked imported leftover (landa) winter coats and jackets.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="About Coat Room | Our Story and Mission">
+<meta property="og:description" content="Learn how Coat Room brings affordable, quality-checked imported winter coats to customers in Pakistan.">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="About Coat Room | Our Story and Mission">
+<meta name="twitter:description" content="Discover affordable imported leftover winter coats and jackets at Coat Room Pakistan.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header animation */
+.site-header {
+  animation: aboutHeader 0.8s ease both;
+}
+
+@keyframes aboutHeader {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo animation */
+.logo {
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logo-mark {
+  animation: aboutLogoFloat 3s ease-in-out infinite;
+}
+
+@keyframes aboutLogoFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* Navigation hover */
+.nav a:not(.btn) {
+  position: relative;
+}
+
+.nav a:not(.btn)::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.nav a:not(.btn):hover::after {
+  width: 100%;
+}
+
+/* About section entrance */
+.about-text {
+  animation: aboutTextIn 1s ease both;
+}
+
+@keyframes aboutTextIn {
+  from {
+    opacity: 0;
+    transform: translateX(-45px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Headings */
+.about-text h1,
+.about-text h2 {
+  animation: aboutHeading 0.8s ease both;
+}
+
+.about-text h2 {
+  animation-delay: 0.2s;
+}
+
+@keyframes aboutHeading {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Paragraph animation */
+.about-text p {
+  animation: aboutParagraph 1s ease both;
+  animation-delay: 0.3s;
+}
+
+@keyframes aboutParagraph {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Image styling and animation */
+.about-art {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  animation: aboutImageIn 1.1s ease both;
+  animation-delay: 0.2s;
+}
+
+.about-display-image {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  animation: aboutImageFloat 4s ease-in-out infinite;
+}
+
+.about-display-image:hover {
+  transform: scale(1.04);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+@keyframes aboutImageIn {
+  from {
+    opacity: 0;
+    transform: translateX(45px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes aboutImageFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Coat Room sign */
+.sign {
+  transition: transform 0.3s ease, letter-spacing 0.3s ease;
+}
+
+.sign:hover {
+  transform: scale(1.06);
+  letter-spacing: 2px;
+}
+
+/* Feature strip animation */
+.strip > div {
+  opacity: 0;
+  animation: aboutFeatureIn 0.8s ease forwards;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.strip > div:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.strip > div:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.strip > div:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+@keyframes aboutFeatureIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.strip > div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.09);
+}
+
+/* Feature headings */
+.strip h3 {
+  transition: color 0.3s ease;
+}
+
+.strip > div:hover h3 {
+  color: #a07850;
+}
+
+/* CTA animation */
+.cta {
+  animation: aboutCtaIn 1s ease both;
+}
+
+@keyframes aboutCtaIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Button hover effects */
+.btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+/* Footer links */
+.site-footer a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.site-footer a:hover {
+  transform: translateX(4px);
+}
+
+/* Scroll reveal */
+.about-reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.about-reveal.about-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .about-display-image {
+    max-width: 100%;
+    height: 300px;
+  }
+
+  .about-text {
+    animation-duration: 0.8s;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .about-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="logo" href="index.html" aria-label="Coat Room home">
+      <svg class="logo-mark" viewBox="0 0 48 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 10a4 4 0 1 0-4-4"/>
+        <path d="M24 10v4L3 26a2 2 0 0 0 1 3.5h40a2 2 0 0 0 1-3.5L24 14"/>
+      </svg>
+      <span>Coat Room</span>
+    </a>
+
+    <nav id="nav" class="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html" aria-current="page">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="blog.html">Blog</a>
+      <a class="btn btn-dark nav-cta" href="shop.html">Shop Now</a>
+    </nav>
+
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+
+<main>
+
+<section class="section">
+  <div class="container about-grid">
+
+    <div class="about-text">
+
+      <h1>About Coat Room – Affordable Winter Fashion in Pakistan</h1>
+
+      <h2>Our Story: Imported Leftover Winter Coats</h2>
+
+      <p>
+        Coat Room sells affordable imported leftover winter coats and jackets
+        in Pakistan. In local markets, these products are commonly known as
+        <strong>landa</strong>. These coats were originally made for stores
+        abroad, and leftover stock becomes available at lower prices than
+        many new winter fashion products.
+      </p>
+
+      <p>
+        We go through the stock, select the coats worth selling and label
+        each one honestly as New, Like New or Pre-loved, so you can shop
+        with confidence.
+      </p>
+
+      <h2>Our Mission: Affordable and Sustainable Winter Fashion</h2>
+
+      <p>
+        Our mission is to make winter warmer and more stylish for everyone
+        by giving imported leftover coats a second life at prices students
+        and young adults can afford. We aim to offer stylish designs,
+        affordable prices and clearly labelled product conditions.
+      </p>
+
+    </div>
+
+    <div class="about-art">
+
+      <img
+        class="about-display-image"
+        src="assets/coats/Coat-Display1.webp"
+        alt="Coat Room collection of imported leftover winter coats"
+        width="600"
+        height="420"
+        loading="lazy"
+      >
+
+      <div class="sign">Coat Room</div>
+
+    </div>
+
+  </div>
+
+  <div class="container">
+
+    <div class="strip">
+
+      <div>
+        <h3>Affordable Prices</h3>
+        <p>Imported leftover coats at budget-friendly prices.</p>
+      </div>
+
+      <div>
+        <h3>Quality Checked</h3>
+        <p>Every coat is checked and its condition is labelled.</p>
+      </div>
+
+      <div>
+        <h3>Stylish Designs</h3>
+        <p>A mix of long coats, overcoats and jackets for women and girls.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+
+    <h2>Find Your Perfect Winter Coat</h2>
+
+    <a class="btn btn-light" href="shop.html">Shop Now</a>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+
+  <div class="container footer-grid">
+
+    <div>
+      <p class="footer-brand">Coat Room</p>
+
+      <p class="footer-text">
+        Imported leftover winter coats (landa) from abroad,
+        sorted, quality checked and sold at affordable prices in Pakistan.
+      </p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+      <h2 class="footer-h">Explore</h2>
+
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+
+    <div>
+      <h2 class="footer-h">Contact</h2>
+
+      <p class="footer-text">
+        <a href="mailto:IDuk1525253@gmail.com">IDuk1525253@gmail.com</a><br>
+        <a href="tel:03495892232">03495892232</a><br>
+        UMER HOUSE PIPELINE BANK COLONY (NEAR QUBA MASJID) DHAMYAL ROAD RAWALPINDI
+      </p>
+
+      <div class="socials">
+
+        <a href="https://www.instagram.com/uk1525253?utm_source=qr&amp;evlk=MXI0M2dqaTlwM2F5" target="_blank" rel="noopener noreferrer" aria-label="Instagram @uk1525253">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.3" cy="6.7" r="1" fill="currentColor"/>
+          </svg>
+        </a>
+
+        <a href="https://www.tiktok.com/@coatroom8" target="_blank" rel="noopener noreferrer" aria-label="TikTok @coatroom8">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16.5 3c.3 2.2 1.6 3.7 3.8 3.9v3a7 7 0 0 1-3.7-1.2v6.2a5.9 5.9 0 1 1-5.9-5.9c.3 0 .6 0 .9.1v3.1a2.9 2.9 0 1 0 2 2.7V3z"/>
+          </svg>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <p class="copyright">
+    &copy; 2026 Coat Room. All rights reserved.
+  </p>
+
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const revealItems = document.querySelectorAll(
+    ".strip, .cta .container, .site-footer .footer-grid > div, .site-footer .footer-grid > nav, .copyright"
+  );
+
+  revealItems.forEach(function (item, index) {
+    item.classList.add("about-reveal");
+    item.style.transitionDelay = (index % 3) * 0.12 + "s";
+  });
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("about-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: "0px 0px -40px 0px"
+    });
+
+    revealItems.forEach(function (item) {
+      observer.observe(item);
+    });
+  } else {
+    revealItems.forEach(function (item) {
+      item.classList.add("about-visible");
+    });
+  }
+});
+</script>
+
+</body>
+</html>
