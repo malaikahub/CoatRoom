@@ -1,6 +1,6 @@
 /* Coat Room service worker: makes the site installable and usable offline.
    Change VERSION whenever you update files so phones fetch the new ones. */
-const VERSION = 'coatroom-v2';
+const VERSION = 'coatroom-v1';
 const CORE = [
   './', 'index.html', 'shop.html', 'about.html', 'contact.html', 'blog.html', 'product.html',
   'css/style.css', 'js/main.js', 'js/products.js', 'manifest.webmanifest',
