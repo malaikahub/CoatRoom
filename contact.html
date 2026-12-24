@@ -444,13 +444,21 @@ html {
       <h2 class="footer-h">Contact</h2>
 
       <p class="footer-text">
-        <a href="mailto:IDuk1525253@gmail.com">
+        <a href="mailto:IDuk1525253@gmail.com"
+           onclick="gtag('event', 'email_click', {
+             event_category: 'contact',
+             event_label: 'Footer Email'
+           });">
           IDuk1525253@gmail.com
         </a>
       </p>
 
       <p class="footer-text">
-        <a href="tel:03495892232">
+        <a href="tel:03495892232"
+           onclick="gtag('event', 'phone_click', {
+             event_category: 'contact',
+             event_label: 'Footer Phone'
+           });">
           03495892232
         </a>
       </p>
@@ -524,6 +532,13 @@ document.addEventListener("submit", function(event) {
     "Customer Email: " + email + "\n\n" +
     "Message:\n" + message
   );
+
+  if (typeof gtag === "function") {
+    gtag("event", "contact_form_open_email", {
+      event_category: "contact",
+      event_label: "Contact Form"
+    });
+  }
 
   window.location.href =
     "mailto:" + recipient +
